@@ -875,6 +875,7 @@
 0x010cd1d9	guarantee_period()
 0x010d1a46	unminted_USDT()
 0x010d1adc	removeNodeFromContext(bytes32,address)
+0x10d1e85c	uniswapV2Call(address,uint256,uint256,bytes)
 0x010d214e	WithdrawProfit(address,uint256)
 0x010dbfec	sell(uint256,bool)
 0x010e3964	mintTokenForPreCrowdsale(address,uint256)
