@@ -109785,7 +109785,7 @@
 0x8b40c51c	transferOff()
 0x8b40e8aa	createDigitalMediaAndReleasesInNewCollection(uint32,string,string,uint32)
 0x8b41166c	delegate(address,uint96)
-0x8b418713	callFunctionFAKE(address,Account.Info,bytes)
+0x8b418713	callFunction(address,(address,uint256),bytes)
 0x8b41cdcd	_hashedSignaturesArray(uint256)
 0x8b423e75	deletePeriod(bytes32)
 0x8b424267	rewardFee()
