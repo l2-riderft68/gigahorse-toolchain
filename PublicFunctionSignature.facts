@@ -1,4 +1,4 @@
-0x00000000	batchLock_63efZf()
+0x00000000	fallback()
 0x00000009	getInitializationCodeFromContractRuntime_6CLUNS()
 0x00000033	matchTokenOrderByAdmin_k44j(uint256[])
 0x000000b6	matchByAdmin_TwH36(uint256[])
